@@ -6,6 +6,11 @@ Simulation and Assurance Environment.
 Open the simulation:
 `https://azjester.github.io/usn-ai-tac-sim/`
 
+The current build includes public real-world topography, 3D terrain,
+topographic and imagery base layers, selectable synthetic mission entities,
+deterministic replay, sensor confidence and uncertainty, store-and-forward
+network behavior, fault injection, recovery, and edge resource monitoring.
+
 This repository contains only the compiled public demonstration. The
 authoritative architecture, Python reference simulation, tests, and planning
 documents remain in the primary project repository.
